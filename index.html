@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Timxpert">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description"
+    content="Timxpert | Motion Design & Video Production. Videos that get you seen, trusted & paid.">
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://timxpert.com/">
+  <meta property="og:title" content="Timxpert | Motion Design & Video Production">
+  <meta property="og:description"
+    content="Timxpert | Motion Design & Video Production. Videos that get you seen, trusted & paid.">
+  <meta property="og:image" content="https://timxpert.com/assets/logo.png">
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://timxpert.com/">
+  <meta property="twitter:title" content="Timxpert | Motion Design & Video Production">
+  <meta property="twitter:description"
+    content="Timxpert | Motion Design & Video Production. Videos that get you seen, trusted & paid.">
+  <meta property="twitter:image" content="https://timxpert.com/assets/logo.png">
+  <title>Timxpert | Motion Design & Video Production</title>
+  <link rel="icon" type="image/png" href="/assets/logo-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <div class="noise-overlay"></div>
+  <div class="cursor-dot" data-cursor-dot></div>
+  <div class="cursor-outline" data-cursor-outline></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="logo">
+        <img src="/assets/logo.png" alt="Timxpert" class="logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'">
+        <span style="display:none">Tim<span class="text-accent">xpert</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="/" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://cal.com/timxpert-bn7l0a/meet.google.com-sbx-njmp-gyq" target="_blank" rel="noopener"
+          class="btn btn-primary">Book a Call</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay">
+    <div class="mobile-nav-inner">
+      <!-- Nav rows -->
+      <div class="mobile-nav-links">
+        <a href="/" class="mobile-nav-link active">Home</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="portfolio.html" class="mobile-nav-link">Portfolio</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </div>
+      <!-- CTA -->
+      <div class="mobile-nav-cta">
+        <a href="https://cal.com/timxpert-bn7l0a/meet.google.com-sbx-njmp-gyq" target="_blank" rel="noopener"
+          class="btn btn-primary mobile-nav-btn">Book a Call</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero hero-centered"
+    style="min-height: min(100vh, 480px); display: flex; align-items: center; text-align: center; position: relative; overflow: hidden; padding-top: 140px; padding-bottom: 20px;">
+    <div class="hero-glow-blob"
+      style="left: 50%; transform: translateX(-50%); top: -100px; width: 600px; height: 600px; position: absolute; background: radial-gradient(circle, rgba(146,84,255,0.18) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0;">
+    </div>
+    <div class="container" style="max-width: 800px; position: relative; z-index: 1;">
+      <div class="fade-in-up">
+        <h1 style="font-size: clamp(32px, 5vw, 60px); letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 24px;">
+          Every great product has a story worth telling</h1>
+        <p style="font-size: 18px; color: var(--text-secondary); margin: 0 auto 40px; line-height: 1.6;">Why not let
+          engaging motion design make it understood in seconds?</p>
+        <div class="hero-cta" style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <button
+            onclick="openVimeoModal('1190852100','MY 2025 SHOWREEL','Showreel','A collection of motion design projects, experiments, and visual stories crafted throughout 2025')"
+            class="btn btn-primary" style="width: 210px;">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"
+              style="width: 20px; height: 20px;">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            Play Showreel
+          </button>
+          <a href="https://cal.com/timxpert-bn7l0a/meet.google.com-sbx-njmp-gyq" target="_blank" rel="noopener"
+            class="btn btn-outline" style="width: 210px;">Book a Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PORTFOLIO MARQUEE ======================== -->
+  <section class="portfolio-marquee-section" style="padding: 20px 0 60px 0; overflow: hidden; position: relative;">
+
+    <!-- Row 1: Left — SERLZO · LANGEASE AI · APPLAI -->
+    <div style="width: 100%; overflow: hidden;">
+      <div class="marquee-wrapper marquee-left">
+        <!-- Set 1 -->
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190702972','SERLZO','Motion Design · Brand Video','A sleek brand film for SERLZO — combining sharp motion design with strategic storytelling.')">
+          <img src="https://vumbnail.com/1190702972.jpg" alt="SERLZO" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190721386','LANGEASE AI','AI · SaaS Explainer','An engaging SaaS explainer for LANGEASE AI breaking down their language AI platform.')">
+          <img src="/assets/Langease.png" alt="LANGEASE AI" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190694647','APPLAI','AI · Product Demo','A polished product demo for APPLAI showcasing their AI-powered platform with smooth UI animations.')">
+          <img src="/assets/APPLAI.png" alt="APPLAI" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <!-- Set 2 (duplicate for seamless loop) -->
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190702972','SERLZO','Motion Design · Brand Video','A sleek brand film for SERLZO — combining sharp motion design with strategic storytelling.')">
+          <img src="https://vumbnail.com/1190702972.jpg" alt="SERLZO" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190721386','LANGEASE AI','AI · SaaS Explainer','An engaging SaaS explainer for LANGEASE AI breaking down their language AI platform.')">
+          <img src="/assets/Langease.png" alt="LANGEASE AI" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190694647','APPLAI','AI · Product Demo','A polished product demo for APPLAI showcasing their AI-powered platform with smooth UI animations.')">
+          <img src="/assets/APPLAI.png" alt="APPLAI" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Right — ATTROVE · PRODUCT POINTERS · DWM 1.0 -->
+    <div style="width: 100%; overflow: hidden;">
+      <div class="marquee-wrapper marquee-right">
+        <!-- Set 1 -->
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190693529','ATTROVE','SaaS · Motion Design','A high-energy motion video for ATTROVE capturing their platform power to attract and retain customers.')">
+          <img src="/assets/Attrove.png" alt="ATTROVE" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190717759','PRODUCT POINTERS','Course · Promo Video','A compelling promo video for Product Pointers designed to drive course enrollments.')">
+          <img src="/assets/PRODUCT-POINTERS.png" alt="PRODUCT POINTERS" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190704732','DWM 1.0','Product Launch · Motion','The official DWM 1.0 launch — cinematic, high-impact, built to create buzz and drive sign-ups.')">
+          <img src="/assets/DWM-1.0.png" alt="DWM 1.0" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <!-- Set 2 (duplicate for seamless loop) -->
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190693529','ATTROVE','SaaS · Motion Design','A high-energy motion video for ATTROVE capturing their platform power to attract and retain customers.')">
+          <img src="/assets/Attrove.png" alt="ATTROVE" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190717759','PRODUCT POINTERS','Course · Promo Video','A compelling promo video for Product Pointers designed to drive course enrollments.')">
+          <img src="/assets/PRODUCT-POINTERS.png" alt="PRODUCT POINTERS" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+        <div class="marquee-item"
+          onclick="openVimeoModal('1190704732','DWM 1.0','Product Launch · Motion','The official DWM 1.0 launch — cinematic, high-impact, built to create buzz and drive sign-ups.')">
+          <img src="/assets/DWM-1.0.png" alt="DWM 1.0" loading="lazy"
+            style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="marquee-play-btn"><svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PORTFOLIO CTA ======================== -->
+  <section style="text-align: center; padding-top: 40px; padding-bottom: 0px;">
+    <a href="portfolio.html" class="btn btn-primary fade-in-up" style="font-size: 16px; padding: 12px 28px;">View Full
+      Portfolio</a>
+  </section>
+
+  <!-- ======================== INTRO TEXT ======================== -->
+  <section class="section intro-text-section" style="padding-top: 80px; padding-bottom: 0; position: relative;">
+    <div class="container" style="max-width: 800px; text-align: center; position: relative; z-index: 1;">
+      <div class="fade-in-up">
+        <h2 style="font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 20px;">
+          Premium videos that drives revenue.
+        </h2>
+        <p style="font-size: 18px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 40px;">
+          You built an incredible product, so stop settling for average marketing.</p>
+
+        <!-- Lottie Animation -->
+        <div class="fade-in-up" style="display: flex; justify-content: center; margin-top: 40px;">
+          <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.10/dist/dotlottie-wc.js" type="module"></script>
+          <dotlottie-wc src="https://lottie.host/6dcf5bd5-67cd-4262-9923-ca9b08897d54/38vXOa7N4T.lottie"
+            style="width: 300px;height: 300px" autoplay loop></dotlottie-wc>
+        </div>
+      </div>
+  </section>
+
+  <!-- ======================== SERVICES ======================== -->
+  <section class="section services-section" id="services" style="padding-top: 40px;">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <h2>Services</h2>
+        <p>High-quality video content for SaaS founders, tech companies, and course creators.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in-up">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3>Explainer Video</h3>
+          <p>Transform your complex SaaS or tech product into a clear, engaging story that your audience understands
+            in 90 seconds or less.</p>
+        </div>
+
+        <div class="service-card fade-in-up">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+          </div>
+          <h3>Product Launch Video</h3>
+          <p>Make a massive impact on day one. I craft high-energy, cinematic launch videos designed to build hype and
+            drive immediate sales.</p>
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3>SaaS Product Demo</h3>
+          <p>Showcase your platform's key features in a polished, professional walkthrough that turns free-trial users
+            into paying customers.</p>
+
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+            </svg>
+          </div>
+          <h3>Course Promo Video</h3>
+          <p>Engaging promo videos that speak directly to your ideal student and push them from hesitation
+            to enrolment.</p>
+
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <h3>How-To Video</h3>
+          <p>I create step-by-step tutorial content that reduces churn, boosts feature adoption, and keeps your users
+            coming back.</p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SHOWCASE STRIP ======================== -->
+  <section class="showcase-section">
+    <div class="container">
+      <div class="showcase-header fade-in-up">
+        <div class="showcase-left">
+          <h2>Video for every stage<br>of your <span class="text-accent-light">marketing funnel.</span></h2>
+        </div>
+        <div class="showcase-right">
+          <p>From top-of-funnel awareness to product demos that close deals - I produce the right video for every
+            campaign goal, tailored to your SaaS or tech brand.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrolling Cards Strip -->
+    <div class="showcase-strip-wrapper">
+      <div class="showcase-strip">
+        <!-- SET 1 -->
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/product-demo.jpeg" alt="Product Demo Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Product Demo Video</h4>
+            <p>Show your platform in action and turn curious visitors into paying customers.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/explainer.jpeg" alt="Explainer Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Explainer Video</h4>
+            <p>Break down your idea in 90 seconds and make your product impossible to ignore.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/course-promo.jpeg" alt="Course Promo Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Course Promo Video</h4>
+            <p>Drive enrolments with compelling promo videos that speak to your ideal student.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/onboarding.jpeg" alt="Onboarding Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Onboarding Video</h4>
+            <p>Reduce churn by getting your users to their "aha moment" faster.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/product-launch.jpeg" alt="Launch Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Launch Video</h4>
+            <p>Build hype and drive signups for your next product launch or feature release.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/how-to.jpeg" alt="How-To Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>How-To Video</h4>
+            <p>Educate your audience, boost feature adoption, and cut support tickets.</p>
+          </div>
+        </div>
+        <!-- SET 2 (duplicate for seamless loop) -->
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/product-demo.jpeg" alt="Product Demo Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Product Demo Video</h4>
+            <p>Show your platform in action and turn curious visitors into paying customers.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/explainer.jpeg" alt="Explainer Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Explainer Video</h4>
+            <p>Break down your idea in 90 seconds and make your product impossible to ignore.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/course-promo.jpeg" alt="Course Promo Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Course Promo Video</h4>
+            <p>Drive enrolments with compelling promo videos that speak to your ideal student.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/onboarding.jpeg" alt="Onboarding Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Onboarding Video</h4>
+            <p>Reduce churn by getting your users to their "aha moment" faster.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/product-launch.jpeg" alt="Launch Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>Launch Video</h4>
+            <p>Build hype and drive signups for your next product launch or feature release.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img class="showcase-thumb" src="/assets/how-to.jpeg" alt="How-To Video"
+            loading="lazy">
+          <div class="showcase-card-body">
+            <h4>How-To Video</h4>
+            <p>Educate your audience, boost feature adoption, and cut support tickets.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================== PROCESS ======================== -->
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <h2>The Process</h2>
+        <p>Wondering what the process looks like? Here’s how your project flows from first call to final delivery.</p>
+      </div>
+      <div class="premium-process">
+        <div class="process-step">
+          <div class="step-line"></div>
+          <div class="step-dot"></div>
+          <div class="step-content">
+            <h3>Book a Call</h3>
+            <p>We jump on a quick call to discuss your product, target audience, and exactly what you want the video to
+              achieve.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="step-line"></div>
+          <div class="step-dot"></div>
+          <div class="step-content">
+            <h3>Project Brief</h3>
+            <p>After the call, you’ll fill a short brief covering your goals, message, and any references. This keeps
+              everything clear from the start.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="step-line"></div>
+          <div class="step-dot"></div>
+          <div class="step-content">
+            <h3>Storyboard / Styleframes</h3>
+            <p>With the script locked in, I design storyboard frames to visualize the direction, pacing, and style of
+              the video for your approval.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="step-line"></div>
+          <div class="step-dot"></div>
+          <div class="step-content">
+            <h3>Animation</h3>
+            <p>Now, sit back and relax. This is where everything comes to life as I animate the visuals based on the
+              approved storyboard.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="step-line" style="display: none;"></div>
+          <div class="step-dot"></div>
+          <div class="step-content">
+            <h3>Delivery & Feedback</h3>
+            <p>Once the animation is ready, you’ll review the draft. I make the final tweaks and deliver the finished,
+              ready-to-use video.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIALS ======================== -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <h2>What clients say</h2>
+        <p>Real results from SaaS founders, tech companies, and course creators I've worked with.</p>
+      </div>
+      <div class="testimonials-grid">
+
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card fade-in-up">
+          <div class="stars">★★★★★</div>
+          <p>"He nails the core problem we are solving. If your product needs motion that tells a clear story, he's
+            worth a look."</p>
+          <div class="testimonial-author">
+            <img src="/assets/TESTIMONIAL-1.jpeg" alt="Tim Monzures" class="author-photo"
+              loading="lazy">
+            <div>
+              <strong>Tim Monzures</strong><br>
+              <span>Founder & CEO at Attrove</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card fade-in-up">
+          <div class="stars">★★★★★</div>
+          <p>"I literally screamed inside of me because how can a video be this flawless? Thank you so much for the
+            exceptional delivery. The video really did an explanation to our goal and idea. Looking forward to working
+            with you again."</p>
+          <div class="testimonial-author">
+            <img src="/assets/TESTIMONIAL-2.jpeg" alt="John Adeniyi" class="author-photo"
+              loading="lazy">
+            <div>
+              <strong>John Adeniyi</strong><br>
+              <span>Brand Strategist</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card fade-in-up">
+          <div class="stars">★★★★★</div>
+          <p>"The video communicates professionalism, because that's what you are. How about excellence? 100%. It's
+            really amazingggggg."</p>
+          <div class="testimonial-author">
+            <img src="/assets/TESTIMONIAL-3.jpeg" alt="Bukunmi Afolabi" class="author-photo"
+              loading="lazy">
+            <div>
+              <strong>Bukunmi Afolabi</strong><br>
+              <span>Social Media Manager</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================== FAQ ======================== -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about working with me.</p>
+      </div>
+      <div class="faq-accordion fade-in-up">
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What's required on my end?</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <ul>
+              <li>Brand guidelines (logo, fonts, colors, etc.)</li>
+              <li>Figma files including necessary UI elements</li>
+              <li>Clear feedback during reviews</li>
+              <li>Video references (if you have specific styles in mind)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you offer revisions?</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! I believe in collaboration and refining the work to match your vision. Each project includes a set
+              number of revision rounds, which we’ll define in the project scope.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What kinds of videos can you create?</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>I work on a variety of videos, but some of the most requested are:</p>
+            <ul>
+              <li>Explainer videos</li>
+              <li>Product demos</li>
+              <li>Product launches</li>
+              <li>Course promos</li>
+              <li>How-to videos</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you offer custom packages?</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. For projects with 3+ videos or ongoing collaboration, I offer custom packages designed around
+              your needs. Reach out to me and I'll build something that works for you.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How much does a video cost?</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Every project is different. Most clients invest between $200 and $500 depending on deliverables and
+              turnaround. You'll get a transparent quote after our first call, no surprises.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT SECTION ======================== -->
+  <section id="old-contact" class="section cta-banner-section" style="display: none;">
+    <div class="container">
+      <div class="cta-banner fade-in-up">
+        <div class="cta-banner-glow"></div>
+        <div class="cta-banner-content" style="text-align: center;">
+          <h2>Let's work together.</h2>
+          <p style="margin-bottom: 2rem;">I'm currently accepting new projects. Reach out via email or send me a DM on
+            any of my social channels below.</p>
+
+          <div style="display: flex; flex-direction: column; gap: 1rem; max-width: 400px; margin: 0 auto;">
+            <a href="mailto:workwithtimxpert@gmail.com" class="contact-link">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                stroke-width="2" style="width: 20px; height: 20px;">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              workwithtimxpert@gmail.com
+            </a>
+            <a href="https://www.instagram.com/timxpert?igsh=cHU3aTluOXQ3M2Jj" target="_blank" rel="noopener"
+              class="contact-link">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                style="width: 20px; height: 20px;">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+              Instagram
+            </a>
+            <a href="https://x.com/timxpert" target="_blank" rel="noopener" class="contact-link">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                style="width: 20px; height: 20px;">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+              X (Twitter)
+            </a>
+            <a href="https://www.linkedin.com/in/timothy-goodness-367708274?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank" rel="noopener" class="contact-link">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                style="width: 20px; height: 20px;">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ======================== NEW UNIFIED FOOTER ======================== -->
+  <footer id="contact" style="background-color: #000000; padding-bottom: 50px; text-align: center; position: relative;">
+
+    <!-- Big Profile Image (Pan Effect) -->
+    <div class="fade-in-up"
+      style="width: 100%; position: relative; overflow: hidden; margin-bottom: 80px; background-color: #000000;">
+      <img src="/assets/footer-image.jpeg" alt="Timothy" class="footer-me-img" loading="lazy"
+        style="width: 100%; height: auto; display: block; transform-origin: center; will-change: transform;">
+    </div>
+
+    <div class="container" style="background-color: #000000; position: relative; z-index: 10;">
+
+      <!-- CTA Text -->
+      <h2 class="fade-in-up"
+        style="font-size: clamp(36px, 5vw, 64px); letter-spacing: -0.02em; margin-bottom: 16px; color: rgba(255,255,255,0.9);">
+        Let's make some magic</h2>
+      <p class="fade-in-up"
+        style="font-size: 18px; color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto 40px; line-height: 1.6;">
+        Have a product worth showing? Let's make a video that gets it the attention it deserves.
+      </p>
+
+      <a href="https://cal.com/timxpert-bn7l0a/meet.google.com-sbx-njmp-gyq" target="_blank" rel="noopener"
+        class="btn btn-primary fade-in-up"
+        style="font-size: 16px; padding: 14px 32px; margin-bottom: 100px; display: inline-flex;">Book a Call</a>
+
+      <!-- Divider removed as requested -->
+
+      <!-- Footer Links / Bottom row -->
+      <div class="footer-bottom-flex"
+        style="display: flex; justify-content: center; text-align: left; flex-wrap: wrap; gap: 60px;">
+
+        <div class="footer-links-col" style="min-width: 140px;">
+          <h4 class="footer-heading" style="font-size: 16px; margin-bottom: 20px; color: rgba(255,255,255,0.9);">
+            Navigation</h4>
+          <div class="footer-links" style="display: flex; flex-direction: column; gap: 16px; font-size: 14px;">
+            <a href="/" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">Home</a>
+            <a href="about.html"
+              style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">About</a>
+            <a href="portfolio.html"
+              style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">Portfolio</a>
+            <a href="#contact"
+              style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">Contact</a>
+          </div>
+        </div>
+        <div class="footer-links-col" style="min-width: 140px;">
+          <h4 class="footer-heading" style="font-size: 16px; margin-bottom: 20px; color: rgba(255,255,255,0.9);">
+            Services</h4>
+          <div class="footer-links" style="display: flex; flex-direction: column; gap: 16px; font-size: 14px;">
+            <a href="#services"
+              style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">Explainer Video</a>
+            <a href="#services"
+              style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">SaaS Demo</a>
+            <a href="#services"
+              style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">Course Promo</a>
+            <a href="#services"
+              style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s;">How-To Video</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright and Socials and Back to top -->
+      <div class="footer-bottom-bar">
+        <p style="color: rgba(255,255,255,0.7); font-size: 14px; margin: 0;">&copy; 2026 Timxpert. All rights reserved.
+        </p>
+
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+          style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8); padding: 8px 16px; border-radius: 20px; cursor: pointer; font-size: 14px; transition: all 0.3s; margin: 0 auto;"
+          onmouseover="this.style.background='rgba(255,255,255,0.1)'; this.style.color='#fff';"
+          onmouseout="this.style.background='rgba(255,255,255,0.05)'; this.style.color='rgba(255,255,255,0.8)';">
+          &uarr; Back to Top
+        </button>
+
+        <div class="social-links" style="margin-top: 0; display: flex; gap: 12px; justify-content: center;">
+          <a href="https://www.instagram.com/timxpert?igsh=cHU3aTluOXQ3M2Jj" target="_blank" rel="noopener"
+            class="social-link"
+            style="width: 40px; height: 40px; border-radius: 50%; background: #ffffff; border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; color: #000000; transition: all 0.3s;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+              style="width: 18px; height: 18px;">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://x.com/timxpert" target="_blank" rel="noopener" class="social-link"
+            style="width: 40px; height: 40px; border-radius: 50%; background: #ffffff; border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; color: #000000; transition: all 0.3s;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+              style="width: 18px; height: 18px;">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/timothy-goodness-367708274" target="_blank" rel="noopener"
+            class="social-link"
+            style="width: 40px; height: 40px; border-radius: 50%; background: #ffffff; border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; color: #000000; transition: all 0.3s;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+              style="width: 18px; height: 18px;">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var _vmPlayer = null;
+
+    // Lazily load Vimeo SDK then resolve
+    function loadVimeoSDK() {
+      return new Promise(function (resolve) {
+        if (window.Vimeo) { resolve(); return; }
+        var s = document.createElement('script');
+        s.src = 'https://player.vimeo.com/api/player.js';
+        s.onload = resolve;
+        document.head.appendChild(s);
+      });
+    }
+
+    function openVimeoModal(videoId, title, category, summary) {
+      var modal = document.getElementById('heroVideoModal');
+      var iframe = document.getElementById('heroVideoIframe');
+      var titleEl = document.getElementById('videoModalTitle');
+      var summaryEl = document.getElementById('videoModalSummary');
+      var overlay = document.getElementById('vmPlayOverlay');
+
+      if (titleEl) titleEl.textContent = title;
+      if (summaryEl) summaryEl.textContent = summary;
+
+      // Load paused — no autoplay, controls visible after play starts
+      iframe.src = 'https://player.vimeo.com/video/' + videoId
+        + '?autoplay=0&controls=1&title=0&byline=0&portrait=0';
+
+      // Show our custom play button
+      if (overlay) overlay.style.opacity = '1';
+      if (overlay) overlay.style.pointerEvents = 'auto';
+
+      _vmPlayer = null; // reset player instance
+
+      if (modal) { modal.classList.add('active'); document.body.style.overflow = 'hidden'; }
+    }
+
+    function vmPlayVideo() {
+      var overlay = document.getElementById('vmPlayOverlay');
+      var iframe = document.getElementById('heroVideoIframe');
+
+      // Hide overlay immediately for snappy feel
+      if (overlay) { overlay.style.opacity = '0'; overlay.style.pointerEvents = 'none'; }
+
+      loadVimeoSDK().then(function () {
+        if (!_vmPlayer) {
+          _vmPlayer = new Vimeo.Player(iframe);
+        }
+        _vmPlayer.play().catch(function (err) {
+          // If play fails, show overlay again
+          if (overlay) { overlay.style.opacity = '1'; overlay.style.pointerEvents = 'auto'; }
+          console.warn('Vimeo play failed:', err);
+        });
+      });
+    }
+
+    function closeVideoModal() {
+      var modal = document.getElementById('heroVideoModal');
+      var iframe = document.getElementById('heroVideoIframe');
+      var overlay = document.getElementById('vmPlayOverlay');
+
+      if (modal) modal.classList.remove('active');
+      document.body.style.overflow = '';
+
+      // Stop playback by clearing src
+      iframe.src = '';
+      _vmPlayer = null;
+
+      // Reset overlay for next open
+      if (overlay) { overlay.style.opacity = '1'; overlay.style.pointerEvents = 'auto'; }
+    }
+
+    // Upgrade thumbnails via Vimeo oEmbed for select videos
+    (function () {
+      var ids = ['1190721386', '1190693529', '1190694647', '1190704732', '1190717759'];
+      ids.forEach(function (id) {
+        fetch('https://vimeo.com/api/oembed.json?url=https://vimeo.com/' + id + '&width=1280')
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            var url = data.thumbnail_url || '';
+            // Request highest available width from Vimeo CDN
+            url = url.replace(/_\d+(\.jpg)/, '_1280$1');
+            if (!url) return;
+            document.querySelectorAll('img[src*="vumbnail.com/' + id + '"]').forEach(function (img) {
+              img.src = url;
+            });
+          })
+          .catch(function () { }); // keep vumbnail fallback on error
+      });
+    })();
+  </script>
+
+  <script type="module" src="/script.js"></script>
+
+  <!-- Portfolio Modal -->
+  <div class="portfolio-modal" id="portfolioModal">
+    <div class="modal-overlay" onclick="closeModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h2 class="modal-title" id="modalTitle">Project Name</h2>
+      <p class="modal-category" id="modalCategory">Category</p>
+      <div class="modal-divider"></div>
+      <div class="modal-section">
+        <h3>Project Summary</h3>
+        <p id="modalDesc">Project description goes here.</p>
+      </div>
+      <div class="modal-section">
+        <h3>My Involvement</h3>
+        <ul class="modal-list">
+          <li>Concept and Scripting</li>
+          <li>Storyboarding</li>
+          <li>Commercial Production</li>
+          <li>UI Animations</li>
+          <li>Dedicated Project Management</li>
+        </ul>
+      </div>
+      <a href="https://cal.com/timxpert-bn7l0a/meet.google.com-sbx-njmp-gyq" target="_blank" rel="noopener"
+        class="btn btn-primary modal-btn">Book a Call</a>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="heroVideoModal">
+    <div class="video-modal-overlay" onclick="closeVideoModal()"></div>
+    <div class="video-modal-wrapper">
+      <button class="video-modal-close" onclick="closeVideoModal()">&times;</button>
+
+      <div class="video-modal-player">
+        <!-- Custom circular play button overlay -->
+        <div class="vm-play-overlay" id="vmPlayOverlay" onclick="vmPlayVideo()">
+          <div class="vm-play-btn">
+            <svg viewBox="0 0 24 24" fill="white">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </div>
+        </div>
+        <iframe id="heroVideoIframe" style="width:100%;height:100%;border:none;" src=""
+          allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+
+      <div class="video-modal-details">
+        <h2 id="videoModalTitle">Product Video Showcase</h2>
+        <hr class="video-modal-divider">
+        <h3>Project Summary</h3>
+        <p id="videoModalSummary">We produced high-quality product videos showcasing versatile uses of our new cases.
+          Upbeat and current, all done in-studio to highlight premium features and drive conversions.</p>
+
+
+        <a href="https://cal.com/timxpert-bn7l0a/meet.google.com-sbx-njmp-gyq" target="_blank" rel="noopener"
+          class="btn btn-primary video-modal-btn">Book a call</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" aria-label="Back to top"
+    style="position: fixed; bottom: 30px; right: 30px; background: var(--accent-purple); color: white; border: none; border-radius: 50%; width: 50px; height: 50px; font-size: 24px; cursor: pointer; display: none; align-items: center; justify-content: center; z-index: 1000; box-shadow: 0 4px 12px rgba(146,84,255,0.4); transition: opacity 0.3s, transform 0.3s; opacity: 0; transform: translateY(20px);">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+
+</body>
+
+</html>

@@ -1,0 +1,424 @@
+/* ============================================================
+   Portfolio Page — Dark Bento Grid (astra-motion style)
+   ============================================================ */
+
+/* Page base */
+body.dark-page {
+  background: #ffffff;
+  color: #1e1b4b;
+}
+
+/* ── Navbar overrides ───────────────────────────────────── */
+.navbar--dark {
+  background: rgba(255,255,255,0.92);
+  border-bottom: 1px solid rgba(0,0,0,0.07);
+}
+.nav-link--light { color: #374151; }
+.nav-link--light:hover, .nav-link--light.active { color: #7c3aed; }
+.nav-toggle--light span { background: #374151; }
+.mobile-nav-overlay--dark { background: #ffffff; }
+
+/* ── Hero ────────────────────────────────────────────────── */
+.pf-hero {
+  padding: 160px 0 64px;
+  text-align: center;
+}
+
+.pf-hero__title {
+  font-size: clamp(40px, 6vw, 72px);
+  font-weight: 800;
+  color: #1e1b4b;
+  line-height: 1.08;
+  margin-bottom: 20px;
+}
+
+.pf-hero__sub {
+  font-size: 18px;
+  font-style: italic;
+  color: #7c3aed;
+  font-weight: 500;
+  margin: 0 auto;
+  letter-spacing: 0.01em;
+}
+
+/* ── Card Grid ───────────────────────────────────────────── */
+.pf-grid-section {
+  padding-bottom: 96px;
+}
+
+.pf-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px 24px;
+}
+
+/* ── Portfolio Card ──────────────────────────────────────── */
+.pf-card {
+  cursor: pointer;
+}
+
+.pf-card__thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e5e7eb;
+  margin-bottom: 14px;
+  transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.35s ease;
+}
+
+.pf-card:hover .pf-card__thumb {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(124, 58, 237, 0.15);
+}
+
+.pf-card__title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e1b4b;
+  line-height: 1.4;
+  margin: 0;
+  transition: color 0.2s ease;
+}
+
+.pf-card:hover .pf-card__title {
+  color: #7c3aed;
+}
+
+/* ── CTA ─────────────────────────────────────────────────── */
+.pf-cta {
+  text-align: center;
+  padding: 100px 0;
+  background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 50%, #f5f3ff 100%);
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pf-cta h2 {
+  font-size: clamp(28px, 4vw, 48px);
+  color: #1e1b4b;
+  margin-bottom: 16px;
+}
+
+.pf-cta p {
+  max-width: 480px;
+  margin: 0 auto 36px;
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ── Footer light overrides ──────────────────────────────── */
+.footer--dark {
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-heading--light { color: #374151; }
+
+.footer-links--dark a {
+  color: #6b7280;
+  text-decoration: none;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 10px;
+  transition: color 0.2s ease;
+}
+
+.footer-links--dark a:hover { color: #7c3aed; }
+
+.footer-bottom--dark {
+  border-top: 1px solid #e5e7eb;
+  color: #9ca3af;
+}
+
+.social-link--dark {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  color: #6b7280;
+}
+
+.social-link--dark:hover {
+  background: #f5f3ff;
+  border-color: #7c3aed;
+  color: #7c3aed;
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .pf-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .pf-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 16px;
+  }
+  .pf-hero { padding: 120px 0 48px; }
+}
+
+@media (max-width: 480px) {
+  .pf-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   Filter Bar
+   ============================================================ */
+.pf-filter-section {
+  padding: 0 0 40px;
+}
+
+.pf-filter-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pf-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pf-filter-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.pf-filter-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: #f9fafb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 14px center;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 40px 10px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e1b4b;
+  cursor: pointer;
+  min-width: 180px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.pf-filter-select:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124,58,237,0.12);
+}
+
+.pf-filter-select:hover {
+  border-color: #a78bfa;
+}
+
+.pf-clear-btn {
+  background: transparent;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.pf-clear-btn:hover {
+  border-color: #7c3aed;
+  color: #7c3aed;
+  background: #f5f3ff;
+}
+
+/* ============================================================
+   Portfolio Grid (overrides old .portfolio-grid)
+   ============================================================ */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 24px;
+}
+
+/* ============================================================
+   pf-card — thumbnail + play overlay
+   ============================================================ */
+.pf-card {
+  cursor: pointer;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.pf-card__thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #e5e7eb;
+  margin-bottom: 14px;
+  transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.35s ease;
+}
+
+.pf-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.pf-card:hover .pf-card__thumb {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 48px rgba(124,58,237,0.18);
+}
+
+.pf-card:hover .pf-card__thumb img {
+  transform: scale(1.04);
+}
+
+/* Play button overlay — top-right */
+.pf-card__play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 12px;
+  background: rgba(0,0,0,0);
+  transition: background 0.3s ease;
+}
+
+.pf-card__play svg {
+  width: 26px;
+  height: 26px;
+  color: #fff;
+  background: rgba(0,0,0,0.60);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 50%;
+  padding: 6px;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.3s ease, transform 0.3s ease, background 0.25s ease;
+}
+
+.pf-card:hover .pf-card__play {
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(2px);
+}
+
+.pf-card:hover .pf-card__play svg {
+  opacity: 1;
+  transform: scale(1.12);
+  background: rgba(0,0,0,0.85);
+}
+
+/* Card body */
+.pf-card__body { padding: 0 2px; }
+
+.pf-card__title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin: 0 0 8px;
+  letter-spacing: 0.02em;
+  transition: color 0.2s;
+}
+
+.pf-card:hover .pf-card__title { color: #7c3aed; }
+
+/* Tags */
+.pf-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pf-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pf-tag--industry {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.pf-tag--type {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+/* ============================================================
+   Empty state
+   ============================================================ */
+.pf-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 80px 20px;
+  text-align: center;
+  color: #9ca3af;
+}
+
+.pf-empty svg {
+  width: 48px;
+  height: 48px;
+  opacity: 0.4;
+}
+
+.pf-empty p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #6b7280;
+  margin: 0;
+}
+
+.pf-empty button {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.pf-empty button:hover { background: #6d28d9; }
+
+/* ============================================================
+   Responsive overrides
+   ============================================================ */
+@media (max-width: 1024px) {
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .portfolio-grid { grid-template-columns: 1fr; gap: 24px; }
+  .pf-filter-bar { flex-direction: column; align-items: stretch; }
+  .pf-filter-select { min-width: 100%; }
+  .pf-clear-btn { width: 100%; text-align: center; }
+}
